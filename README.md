@@ -58,3 +58,10 @@ git clone https://github.com/yourusername/2133-blinkie-generator.git
 cd 2133-blinkie-generator
 
 ```
+
+---
+
+## license
+
+[MIT](LICENSE). the bundled `public/fonts/runescape.woff2` isn't covered: it's a
+RuneScape-style font and its rights stay with its owners.
